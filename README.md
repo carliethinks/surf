@@ -5,6 +5,11 @@ Surf Things Thinks' thinks a player would wanna know smiles (ง ͠° ͟ʖ ͡°)
 
 *Connect to a surf server, then download the map!*
 
+#  Install Game Software like Counterstrike2 
+The default installation includes a range of starter packages that you can expand and contract according to your needs. When adding software, don your security hat and remember that additional software creates additional attack surface. Only install what’s necessary.
+
+Add-on software is often provided in the form of precompiled packages as well
+
 # Map Start Zone / Platform
 1. Leaving the Map Start Zone Effectively
 2. Want to Speed Jump, or get a start, (`w` + `jump` and strafing) 320-420 u/s
@@ -14,6 +19,7 @@ Surf Things Thinks' thinks a player would wanna know smiles (ง ͠° ͟ʖ ͡°)
 You are are now strafing to board, or hop, to a map zone/ramp.
   
   # Map Ramps 
+  Never hold W when surfing a ramp, you will lose speed and struggle. Just A and D are needed alongside the mouse. 
 - When surfed right, gain you speed.
 - use to travel the map and depart for next ramp or zone
 - Hold the lamp
@@ -46,9 +52,17 @@ Velocity Girl!
             
 
  #### [BB] Servers
-
-After [BB] Servers' 20th Birthday, Come February 1st 2027, all [BB] GMod services will be taken offline and shuttered. Until that point, all services will remain online and function as expected.
+ '[BB]' is one of the oldest Garry's Mod communities still around today. Formed in Summer of 2006 the focus at the time was primarily on the Roleplay aspect of the community.
+Come February 1st 2027, all [BB] GMod services will be taken offline and shuttered. Until that point, all services will remain online and function as expected.
 It is confirmed on Christmas Day (December 25th 2026) a standalone copy of Surf will be released. 
+
+# Player Model Cosmetics and Market 
+<img src="https://github.com/carliethinks/surf/blob/main/Soders_Spacebuddy.png" width="100" height="100"> <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_HalloweenModelTexture.png" width="100" height="100"> <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool1.png" width="100" height="100">
+<img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool2.png" width="100" height="100">
+<img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool3.png" width="100" height="100">
+<img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool4.png" width="100" height="100">
+
+
 
 
 To Emote type in console act and one of the words below `act dance`
@@ -78,7 +92,15 @@ For an almanac of Notes about Garry's Mod. Contribute to Sod-ers/GMod-Resources 
               in console type connect 135.148.136.5:60700  
 
 #### Garfield Gang Servers
-![20261224GarfieldServers](https://github.com/carliethinks/surf/blob/main/20261224CS2GarfieldServer.jpg)
+New players get a quick tour when they join: rules, how ranks & points work, music, Incremental, paint, and every command. The new rank system 2026 runs like KSF/ckSurf (it's a direct port of ckSurf's timer ranking system) and is now point-based.
+
+![Cs2 Knife and Glove Combo](https://github.com/carliethinks/surf/blob/main/CS2GarfieldHUD.jpg)
+say `!skins`
+
+![Garfield Gang Website](https://github.com/carliethinks/surf/blob/main/GarfieldGangWebsite.png)    
+
+"Check records, view replays, and favorite maps!")
+
 
 
 # Surfs Up 
