@@ -52,9 +52,9 @@ Velocity Girl!
             
 
  #### [BB] Servers
- '[BB]' is one of the oldest Garry's Mod communities still around today. Formed in Summer of 2006 the focus at the time was primarily on the Roleplay aspect of the community.
+ '[BB]' is one of the oldest Garry's Mod communities still around today. Formed in Summer of 2006 the focus at the time was primarily on the Roleplay aspect of the community. Surf was considered feature complete and for the most part continues to be deemed as such. There were some updates to fix and improve various bits and pieces, but nothing major. Developers have been working to improve saveloc 2026. Year of the better saveloc?
 Come February 1st 2027, all [BB] GMod services will be taken offline and shuttered. Until that point, all services will remain online and function as expected.
-It is confirmed on Christmas Day (December 25th 2026) a standalone copy of Surf will be released. 
+It is confirmed on Christmas Day (December 25th 2026) a standalone copy of Surf will be released. Check out the [Development Blog](https://blog.bbservers.co.uk/)
 
 # Player Model Cosmetics and Market 
 <img src="https://github.com/carliethinks/surf/blob/main/Soders_Spacebuddy.png" width="100" height="100"> <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_HalloweenModelTexture.png" width="100" height="100"> <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool1.png" width="100" height="100">
@@ -62,8 +62,8 @@ It is confirmed on Christmas Day (December 25th 2026) a standalone copy of Surf 
 <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool3.png" width="100" height="100">
 <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool4.png" width="100" height="100">
 
-
-
+# Carlies HUD on BB 
+![BBCarlieshud](https://github.com/carliethinks/surf/blob/main/BBServerWeInLine2026.jpg)
 
 To Emote type in console act and one of the words below `act dance`
 `dance`  `halt` `muscle` `robot` `wave` `zombie`
