@@ -3,6 +3,8 @@
 
 Surf Things Thinks' thinks a player would wanna know smiles (ง ͠° ͟ʖ ͡°)ง
 
+*Connect to a surf server, then download the map!*
+
 # Map Start Zone / Platform
 1. Leaving the Map Start Zone Effectively
 2. Want to Speed Jump, or get a start, (`w` + `jump` and strafing) 320-420 u/s
@@ -67,18 +69,17 @@ https://github.com/Sod-ers/GMod-Resources
 For an almanac of Notes about Garry's Mod. Contribute to Sod-ers/GMod-Resources development by creating an account on GitHub.
 
 # Counterstrike 2
+
     Servers
               Garfield Gang Easy Surf! FREE SPEECH SERVER  
-              in console type `connect 135.148.136.221:60500  
-              
-              JazzCS.net | SURF EASY T1-2 | RampFix | !skin !knife !gloves  
-              in console type connect 51.81.48.175:27015
+              in console type connect 135.148.136.221:60500 
             
               Garfield Gang Hard Surf! FREE SPEECH SERVER  
               in console type connect 135.148.136.5:60700  
-              
-              JazzCS.net | SURF HARD (T3-5) | !skin !knife !gloves
-              in console type connect 51.81.48.175:27019
+
+#### Garfield Gang Servers
+![20261224GarfieldServers](https://github.com/carliethinks/surf/blob/main/20261224CS2GarfieldServer.jpg)
+
 
 # Surfs Up 
 
