@@ -1,6 +1,6 @@
 ### surf_garden
 
-![surf_garden](https://github.com/carliethinks/surf/blob/main/porting/surf_garden/surf_garden%20background.jpg)
+![surf_garden](https://github.com/carliethinks/surf/blob/main/porting/bin/surf_garden%20background.jpg)
 
 ## Creator
 [Ddissociated](https://gamebanana.com/members/1540829)  
