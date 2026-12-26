@@ -56,6 +56,12 @@ Velocity Girl!
 Come February 1st 2027, all [BB] GMod services will be taken offline and shuttered. Until that point, all services will remain online and function as expected.
 It is confirmed on Christmas Day (December 25th 2026) a standalone copy of Surf will be released. Check out the [Development Blog](https://blog.bbservers.co.uk/)
 
+This experience wouldn't be possible without these people.  
+      Teddi (76561197981751723)  
+      Kaiden (76561197988039164)  
+      Killermon (76561197995424977)  
+      and a special thanks to The [BB] Community (bbservers.co.uk)
+
 # Player Model Cosmetics and Market 
 <img src="https://github.com/carliethinks/surf/blob/main/Soders_Spacebuddy.png" width="100" height="100"> <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_HalloweenModelTexture.png" width="100" height="100"> <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool1.png" width="100" height="100">
 <img src="https://github.com/carliethinks/surf/blob/main/bin/Soders_Cool2.png" width="100" height="100">
