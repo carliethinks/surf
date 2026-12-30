@@ -2,30 +2,40 @@
 
 ![surf_garden](https://github.com/carliethinks/surf/blob/main/porting/bin/surf_garden%20background.jpg)
 
-## Creator
-[Ddissociated](https://gamebanana.com/members/1540829)  
-[Source](https://gamebanana.com/mods/72097)
+****Ranked as of January 2027 on Surfs Up! ********
 
-#### Bonus Creator
-[S a g a n](https://gamebanana.com/members/1646666)
+A stroll through the garden. Tier 1 Staged Map by ddissociated
 
-# Creator Notes
-I wanted to see how far I could take my mapping. This map is the result. I hope you enjoy!
+Recognized by carliethinks using https://github.com/bearlikelion/MapCraft
 
-# Porting notes
 
-Works ported to Surfs Up are recognized by carliethinks using https://github.com/bearlikelion/MapCraft
-[Map Zone Source](https://github.com/fuckTimer/zones/tree/main/Tier1)
+Map-Source https://gamebanana.com/mods/72097
+Map-Author https://gamebanana.com/members/1540829
 
-- [Surfs Up Steam Page](https://store.steampowered.com/app/3454830/SurfsUp/)  
-    
-   - [surf_garden Surfs Up Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3860943864)  
+Maze bonus by S a g a n
+### Porting Notes
+Works ported to Surfs Up are recognized by carliethinks using [https://github.com/bearlikelion/MapCraft](https://github.com/bearlikelion/MapCraft) [Map Zone Source](https://github.com/♥♥♥♥♥♥♥♥♥/zones/tree/main/Tier1) for Surfs Up!
+- [Surfs Up Steam Page](https://store.steampowered.com/app/3454830/SurfsUp/)
 
-V1 Ported 20261224    
+V2 Ported 20261230
+	from source
+V1 Ported 20261222
 
 # Carlie's Notes
-Faced challenges.   
-Need to learn how to work with zones among other things. 
-Butchered the map and need to learn more  
-Smile,   
-Surfs Up!  
+Reset Leaderboard
+Moved Player Spawn point from bhop bonus to Stage 1
+Added Bhop Zones on split, or portal platforms, fixing V1 Stage 1 Portal 
+Lowered kill floor on stage 3. 
+
+Added Bhop Zone in bhop bonus, still failing, increased bhop zone height, no diff. Removed Zone Start and Finish Zones for now (there are 3 total)
+
+
+
+Smile,
+Surfs Up!
+
+
+___
+Ca
+![[Pasted image 20261229194629.png]]
+
